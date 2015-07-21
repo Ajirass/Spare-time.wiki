@@ -1,6 +1,6 @@
 # Liste des dépendances du projet
 
-# Bundles
-##Fos
+## Bundles
+### Fos
 
 * FosUserBundle
